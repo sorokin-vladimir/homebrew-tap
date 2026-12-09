@@ -5,28 +5,28 @@
 class Vicus < Formula
   desc "Ambient miniature worlds in the terminal"
   homepage "https://github.com/sorokin-vladimir/vicus"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.3/vicus_darwin_amd64.tar.gz"
-      sha256 "5adea5335258e2210a7cfa568b2385badab7463603c653d3071189e3865672a9"
+      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.4/vicus_darwin_amd64.tar.gz"
+      sha256 "03a52f49144281ab7b938d2489659803b8257dabb12201bcce00f02bd9c96e73"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.3/vicus_darwin_arm64.tar.gz"
-      sha256 "b5a527ec95105bc0596e020a9a41bff07fe688b75652cac226c4955380aeee4e"
+      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.4/vicus_darwin_arm64.tar.gz"
+      sha256 "91a3ed989e23aea824df38c9fa3b00e48fa22c735f5aba15fe8125012b673c12"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.3/vicus_linux_amd64.tar.gz"
-      sha256 "2800d110248710caebdc689c1fc2d5517af4bea029fdf48a88cd583a5deab29e"
+      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.4/vicus_linux_amd64.tar.gz"
+      sha256 "6610ba50df3c6442d9b85f76fec10a5e4b363b4a60db159d063bf41371858f2f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.3/vicus_linux_arm64.tar.gz"
-      sha256 "5364775b5429eb187a7fa2f75a1c464a5661b355bcd9a902c576676e6eebb608"
+      url "https://github.com/sorokin-vladimir/vicus/releases/download/v0.1.4/vicus_linux_arm64.tar.gz"
+      sha256 "f560a66db3b81a6ffeeff2f4add16d48a186d597a08c61eae2b314eff56769a0"
     end
   end
 
