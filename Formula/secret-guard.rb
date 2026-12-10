@@ -5,28 +5,28 @@
 class SecretGuard < Formula
   desc "Keeps secret values out of AI coding agents' context"
   homepage "https://github.com/sorokin-vladimir/secret-guard"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.1/secret-guard_darwin_amd64.tar.gz"
-      sha256 "9c941e57cd930a8d2c92d18be947d37c908b0f2d49ab86194a2d4e18a79b3c7c"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.2/secret-guard_darwin_amd64.tar.gz"
+      sha256 "270469b97ed9cc7716f8db907dc19d7da3f207454147088c7f4a570790dfcc72"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.1/secret-guard_darwin_arm64.tar.gz"
-      sha256 "336ac760050eaefd1272283cdde111086e9a7c8df14124ba674af2c9946c52f8"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.2/secret-guard_darwin_arm64.tar.gz"
+      sha256 "6249ab6c39bf42d3aeb50817257bf7f3ddb66266bf8dd6e50c680a8b50a5b974"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.1/secret-guard_linux_amd64.tar.gz"
-      sha256 "a864398b679a76aad493b9fc9064e371f3840115fd1a02ed750f5adeab4da865"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.2/secret-guard_linux_amd64.tar.gz"
+      sha256 "831cb18bab38cd3b06475c1b334df35e6046e3e2e04be5c7c0731ea847210f00"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.1/secret-guard_linux_arm64.tar.gz"
-      sha256 "1c99b053e9ff5a6ccab5dd6593d69c2f1fb152414886c6db1ff1b44a85b10865"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.1.2/secret-guard_linux_arm64.tar.gz"
+      sha256 "e592f2a1af6bc80bd039352762c821355a24e292ab5665e4d35eb766ac72a905"
     end
   end
 
