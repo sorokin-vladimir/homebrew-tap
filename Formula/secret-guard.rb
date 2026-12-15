@@ -5,28 +5,28 @@
 class SecretGuard < Formula
   desc "Keeps secret values out of AI coding agents' context"
   homepage "https://github.com/sorokin-vladimir/secret-guard"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.0/secret-guard_darwin_amd64.tar.gz"
-      sha256 "aec8da1fbd5eec25b74d2768fbe776ee76ddb54847ccad940c60add187c10c3c"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_darwin_amd64.tar.gz"
+      sha256 "fbccc266aac93cf49e751da53fc2235cdb338efd4a0c8579f91075666404b4ef"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.0/secret-guard_darwin_arm64.tar.gz"
-      sha256 "c36d88f5edaec08f7b742227ab2674e22da9deee88f5570ca7d1512a733b567b"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_darwin_arm64.tar.gz"
+      sha256 "e48432220c727433b34984aea2409d6f1bb64be3cf6d2c1f6f2bd30b3b5ff3c6"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.0/secret-guard_linux_amd64.tar.gz"
-      sha256 "1cfbc0c89aab0c698925aeb25ab5e9757071887c568c3964e6927571c0034eef"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_linux_amd64.tar.gz"
+      sha256 "1a0122b53cda7f5fdb50d6f0b72d2a104b8119626349fadd215f143b2e5c0df1"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.0/secret-guard_linux_arm64.tar.gz"
-      sha256 "6e17d2e6fb9f5839bc427f5ecf31e955900583471bbb881c451372d9d2048010"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_linux_arm64.tar.gz"
+      sha256 "a287dad9a2b92d734a340d74e0b7408ecf08968670ef4c48d538a9ec432046c3"
     end
   end
 
