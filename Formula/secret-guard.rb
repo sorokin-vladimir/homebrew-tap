@@ -5,28 +5,28 @@
 class SecretGuard < Formula
   desc "Keeps secret values out of AI coding agents' context"
   homepage "https://github.com/sorokin-vladimir/secret-guard"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_darwin_amd64.tar.gz"
-      sha256 "fbccc266aac93cf49e751da53fc2235cdb338efd4a0c8579f91075666404b4ef"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.4.0/secret-guard_darwin_amd64.tar.gz"
+      sha256 "3ef738225e96cd9658b4b7a4753b59a2b8c938a6bc80e0e077863eef3aa22525"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_darwin_arm64.tar.gz"
-      sha256 "e48432220c727433b34984aea2409d6f1bb64be3cf6d2c1f6f2bd30b3b5ff3c6"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.4.0/secret-guard_darwin_arm64.tar.gz"
+      sha256 "e9fcc511994bb021688e6e6f02212a3c74772e0e6189be2bde041c7e6b7036bc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_linux_amd64.tar.gz"
-      sha256 "1a0122b53cda7f5fdb50d6f0b72d2a104b8119626349fadd215f143b2e5c0df1"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.4.0/secret-guard_linux_amd64.tar.gz"
+      sha256 "699d7fb65f5bb2ce6ceaf53270d8526c5266c3070684fac7524adf8e1b0975f9"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.3.1/secret-guard_linux_arm64.tar.gz"
-      sha256 "a287dad9a2b92d734a340d74e0b7408ecf08968670ef4c48d538a9ec432046c3"
+      url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.4.0/secret-guard_linux_arm64.tar.gz"
+      sha256 "877acd105885873b3f9802d337cf4538de4c6ddc24fafac9ccdf6a4b026e0d0d"
     end
   end
 
