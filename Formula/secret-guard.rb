@@ -8,6 +8,8 @@ class SecretGuard < Formula
   version "0.4.1"
   license "MIT"
 
+  deprecate! date: "2026-12-24", because: :deprecated_upstream, replacement_formula: "sorokin-vladimir/tap/bulkhead"
+
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/sorokin-vladimir/secret-guard/releases/download/v0.4.1/secret-guard_darwin_amd64.tar.gz"
