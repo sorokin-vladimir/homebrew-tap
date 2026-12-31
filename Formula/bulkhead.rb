@@ -5,28 +5,28 @@
 class Bulkhead < Formula
   desc "Limits the harm an AI coding agent can do: secrets, then risky commands"
   homepage "https://github.com/sorokin-vladimir/bulkhead"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.0/bulkhead_darwin_amd64.tar.gz"
-      sha256 "c77bd2b4302d40589a17ee406d51ef34f55c836a1b8513c94cd4d695d6c6bd02"
+      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.1/bulkhead_darwin_amd64.tar.gz"
+      sha256 "256ca0bdb059cadbd94738829cd0daffcfe02a889683dc487dd8e4a9498f927d"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.0/bulkhead_darwin_arm64.tar.gz"
-      sha256 "c85e23dcd0402b03bd535837acd8809eaacac03fed65cf786a57098d7c5ac409"
+      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.1/bulkhead_darwin_arm64.tar.gz"
+      sha256 "bdb6b02800c680aab1e397e1d5b8d9b709cd2e384c31574a618acfdd2366b42b"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.0/bulkhead_linux_amd64.tar.gz"
-      sha256 "e04deec1f4508f36899d2f3d9e88d862f716578c0a9d28975a709f8bd66f3150"
+      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.1/bulkhead_linux_amd64.tar.gz"
+      sha256 "86af32ea7c6b72506958ef3d3d1950a2a6822e27c28d9bd7b2eb886f1fe76458"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.0/bulkhead_linux_arm64.tar.gz"
-      sha256 "c7dc2fb48b61e6e2e066544ac617bcb55bb2904fa2255c87c5d8b3ac486bc363"
+      url "https://github.com/sorokin-vladimir/bulkhead/releases/download/v0.4.1/bulkhead_linux_arm64.tar.gz"
+      sha256 "9b6083e12f01315269ab0ba3f5502a0bbcc2c1f6dd7aef25ebd3670a18351554"
     end
   end
 
