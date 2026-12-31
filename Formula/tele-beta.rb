@@ -5,26 +5,26 @@
 class TeleBeta < Formula
   desc "TUI Telegram client (beta channel)"
   homepage "https://github.com/sorokin-vladimir/tele"
-  version "2.1.11-beta.1"
+  version "2.1.11-beta.2"
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.1/tele_darwin_amd64.tar.gz"
-      sha256 "69cd4c23c25857b6f9988c56a4328667815b6392f36e77d42a09c510c60f091d"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.2/tele_darwin_amd64.tar.gz"
+      sha256 "50212d032c93ce97f303eaa0603c2852e179d2a393e51be92bc27be54788356d"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.1/tele_darwin_arm64.tar.gz"
-      sha256 "32bf8cdb37cf02e6f3f97f2ce09ba91aa721371b47b59cca88dcd29a142a22fe"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.2/tele_darwin_arm64.tar.gz"
+      sha256 "18573b5e479c0ec99c03dfebfab2979ec8bae4575292720304b837fff957ccfe"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.1/tele_linux_amd64.tar.gz"
-      sha256 "114d3751fb706ce1b83924245a7613f4752e461f78cf89506d480604a6331526"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.2/tele_linux_amd64.tar.gz"
+      sha256 "5b5e21ec18a115e1655d7cf704672476c74e3aa9f1be9c1451551c33007e1920"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.1/tele_linux_arm64.tar.gz"
-      sha256 "1040db7c25f6daafb421aff1509bab23aa814770aaa4e5e426bfc8aa7a084577"
+      url "https://github.com/sorokin-vladimir/tele/releases/download/v2.1.11-beta.2/tele_linux_arm64.tar.gz"
+      sha256 "d74c19749ccff1f7901ffdd29d638a0c5e7a33c7fd4f97e074131831548e38de"
     end
   end
 
